@@ -13,5 +13,8 @@ The redirect is a `<meta http-equiv="refresh">` plus a `location.replace`, so it
 with JavaScript disabled and carries the query string and hash across. There is no
 server-side redirect: GitHub Pages serves static files, so this cannot be a 301.
 
+`robots.txt` lives here because crawlers only read it at the root of a domain. It points them to
+the blog's sitemap; the copy in the blog repository is never read.
+
 Keep this repository minimal. Adding a `404.html` here would override the blog's own
 not-found page for every path under the domain, so don't.
