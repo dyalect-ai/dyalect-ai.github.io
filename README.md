@@ -1,5 +1,9 @@
 # dyalect-ai.github.io
 
+**One page that forwards dyalect-ai.github.io to the research blog.**
+
+`meta refresh + location.replace · robots.txt · no 404.html`
+
 The organization root of Dyalect's GitHub Pages. Nothing lives here: this repository
 exists only so that `https://dyalect-ai.github.io` resolves, and its single page forwards
 to the research blog.
