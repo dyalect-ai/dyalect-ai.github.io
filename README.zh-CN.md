@@ -1,34 +1,27 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="dyalect-ai.github.io" width="100%">
+<img src="docs/assets/banner.svg" width="100%" alt="Dyalect on GitHub Pages">
 
-[English](README.md) · **简体中文**
-
-<h3>一个页面，把 dyalect-ai.github.io 转发到研究博客</h3>
-
-`meta refresh + location.replace · robots.txt · no 404.html`
-
-[概览](#概览) · [亮点](#亮点) · [保持最小](#保持最小)
-
-<img alt="Hosting" src="https://img.shields.io/badge/hosting-GitHub%20Pages-000000?labelColor=F4F3EF">
-<img alt="Redirect" src="https://img.shields.io/badge/redirect-meta%20refresh-000000?labelColor=F4F3EF">
+[English](README.md) · **简体中文** &nbsp; / &nbsp; [本地预览](#本地预览) &nbsp; / &nbsp; [访问博客](https://dyalect-ai.github.io/blog/)
 
 </div>
 
-## 概览
+## 从组织主页直达 Dyalect 研究博客。
 
-这是 Dyalect 的 GitHub Pages 的组织根。这里什么内容都没有：这个仓库只为让 `https://dyalect-ai.github.io` 能解析，它唯一的页面转发到研究博客。
+访问 [dyalect-ai.github.io](https://dyalect-ai.github.io/) 会进入[研究博客](https://dyalect-ai.github.io/blog/)。关闭 JavaScript 后跳转仍然有效。文章和导航由 [dyalect-ai/blog](https://github.com/dyalect-ai/blog) 维护。
 
-## 亮点
+<p align="center"><strong>根域名</strong> &nbsp; → &nbsp; <strong>静态跳转</strong> &nbsp; → &nbsp; <strong>/blog/</strong></p>
 
-| | |
-| :--- | :--- |
-| **根** | <https://dyalect-ai.github.io/> 重定向到 `/blog/` |
-| **博客** | <https://dyalect-ai.github.io/blog/>，源码在 [`dyalect-ai/blog`](https://github.com/dyalect-ai/blog) |
-| **重定向** | `<meta http-equiv="refresh">` 加 `location.replace`：关闭 JavaScript 也能用，并带上 query string 和 hash |
-| **不是 301** | GitHub Pages 只提供静态文件，没有服务端重定向 |
-| **`robots.txt`** | 放在这里是因为爬虫只读域名根目录的这个文件；它指向博客的 sitemap，博客仓库里的那份不会被读 |
+## 本地预览
 
-## 保持最小
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-保持这个仓库最小。在这里加 `404.html` 会覆盖博客自己的 404 页面，影响这个域名下的所有路径，所以不要加。
+分别在开启和关闭 JavaScript 的浏览器中访问 http://127.0.0.1:8000/，核对目标地址。本地只提供跳转页。robots.txt 需要保留在域名根目录，404 页面由博客仓库维护。
+
+根目录不要添加自定义 `404.html`，以免覆盖项目站点自己的错误页面。
+
+## 继续阅读
+
+[跳转页面](index.html) &nbsp; · &nbsp; [爬虫规则](robots.txt)
