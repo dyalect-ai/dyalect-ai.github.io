@@ -2,7 +2,7 @@
 
 <img src="docs/assets/banner.svg" width="100%" alt="Dyalect on GitHub Pages">
 
-**English** · [简体中文](README.zh-CN.md) &nbsp; / &nbsp; [Local preview](#local-preview) &nbsp; / &nbsp; [Read the blog](https://dyalect-ai.github.io/blog/)
+[Local preview](#local-preview) &nbsp; / &nbsp; [Read the blog](https://dyalect-ai.github.io/blog/)
 
 </div>
 
